@@ -1,0 +1,9 @@
+# No external dependencies required!
+# This project uses only Python standard library:
+# - re (regular expressions)
+# - string (string constants)
+# - typing (type hints)
+# - unittest (testing)
+
+# Python version requirement:
+# Python 3.6+
